@@ -1,7 +1,8 @@
-import { Unbounded, Manrope } from "next/font/google"
+import localFont from "next/font/local"
 
-const display = Unbounded({ subsets: ["latin"], weight: ["600", "800", "900"], variable: "--font-night-display" })
-const body = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-night-body" })
+// Self-hosted (latin, variable) to avoid next/font/google failing under Turbopack on Vercel.
+const display = localFont({ src: "./fonts/Unbounded-latin-var.woff2", weight: "200 900", variable: "--font-night-display", display: "swap" })
+const body = localFont({ src: "./fonts/Manrope-latin-var.woff2", weight: "200 800", variable: "--font-night-body", display: "swap" })
 
 const PINK = "#ff4fa3"
 const CYAN = "#5ef2ff"
