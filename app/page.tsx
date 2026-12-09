@@ -1,25 +1,11 @@
-import { Navigation } from "@/components/landing/navigation";
-import { HeroSection } from "@/components/landing/hero-section";
-import { FeaturesSection } from "@/components/landing/features-section";
-import { HowItWorksSection } from "@/components/landing/how-it-works-section";
-import { InfrastructureSection } from "@/components/landing/infrastructure-section";
-import { IntegrationsSection } from "@/components/landing/integrations-section";
-import { TestimonialsSection } from "@/components/landing/testimonials-section";
-import { CtaSection } from "@/components/landing/cta-section";
-import { FooterSection } from "@/components/landing/footer-section";
+import type { Metadata } from "next"
+import { NightShiftHome } from "@/components/night/home"
+
+export const metadata: Metadata = {
+  title: "Bayne Studio: independent app and software studio",
+  description: "Bayne Studio is an independent software studio in Jersey City. We make our own apps, like barzi, and build custom software, portals and websites for the places people go.",
+}
 
 export default function Home() {
-  return (
-    <main className="relative min-h-screen overflow-x-hidden noise-overlay">
-      <Navigation />
-      <HeroSection />
-      <FeaturesSection />
-      <HowItWorksSection />
-      <InfrastructureSection />
-      <IntegrationsSection />
-      <TestimonialsSection />
-      <CtaSection />
-      <FooterSection />
-    </main>
-  );
+  return <NightShiftHome />
 }
