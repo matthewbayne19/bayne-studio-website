@@ -1,22 +1,5 @@
-import localFont from "next/font/local"
 import Image from "next/image"
-
-// Self-hosted (latin, variable) because next/font/google has failed under Turbopack on Vercel.
-const serif = localFont({
-  src: [
-    { path: "./fonts/newsreader-latin-opsz-normal.woff2", style: "normal" },
-    { path: "./fonts/newsreader-latin-opsz-italic.woff2", style: "italic" },
-  ],
-  weight: "200 800",
-  variable: "--font-civic-serif",
-  display: "swap",
-})
-const sans = localFont({
-  src: "./fonts/inter-latin-wght-normal.woff2",
-  weight: "100 900",
-  variable: "--font-civic-sans",
-  display: "swap",
-})
+import { serif, sans } from "./fonts"
 
 export const EMAIL = "hello@baynestudio.com"
 const MAILTO = `mailto:${EMAIL}?subject=${encodeURIComponent("Free accessibility check")}`

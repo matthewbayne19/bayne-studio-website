@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { LegalPage, LegalSection } from "@/components/legal/legal-layout"
+import { LegalIntro, LegalList, LegalPage, LegalSection } from "@/components/legal/legal-layout"
 
 export const metadata: Metadata = {
   title: "Privacy Policy — Bayne Studio",
@@ -7,97 +7,118 @@ export const metadata: Metadata = {
 }
 
 const sections = [
-  { id: "information-we-collect", title: "Information we collect" },
-  { id: "how-we-use-it", title: "How we use your information" },
-  { id: "third-party-services", title: "Third-party services" },
-  { id: "data-retention", title: "Data retention" },
+  { id: "what-we-collect", title: "What we collect" },
+  { id: "how-we-use-it", title: "How we use it" },
+  { id: "service-providers", title: "Service providers" },
+  { id: "accessibility-checks", title: "Accessibility checks" },
+  { id: "retention", title: "How long we keep it" },
   { id: "your-choices", title: "Your choices" },
-  { id: "changes", title: "Changes to this policy" },
+  { id: "our-apps", title: "Our apps" },
+  { id: "changes", title: "Changes" },
   { id: "contact", title: "Contact" },
 ]
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPage
-      eyebrow="Legal"
-      title="Privacy Policy"
-      lastUpdated="August 2026"
-      sections={sections}
-    >
-      <p className="text-base text-foreground/80 leading-relaxed mb-14 max-w-[560px]">
-        This Privacy Policy explains how Matthew Bayne LLC, doing business as Bayne Studio
-        (&quot;Bayne Studio,&quot; &quot;we,&quot; &quot;us&quot;), handles information collected
-        through baynestudio.com (the &quot;Site&quot;).
-      </p>
+    <LegalPage eyebrow="Legal" title="Privacy Policy" lastUpdated="December 2026" sections={sections}>
+      <LegalIntro>
+        This policy explains how Matthew Bayne LLC, doing business as Bayne Studio (&quot;we,&quot;
+        &quot;us&quot;), handles information connected to baynestudio.com (the &quot;Site&quot;). The short
+        version: we collect very little, we don&apos;t sell it, and we don&apos;t use tracking cookies.
+      </LegalIntro>
 
-      <LegalSection id="information-we-collect" number={1} title="Information we collect">
+      <LegalSection id="what-we-collect" number={1} title="What we collect">
+        <LegalLists />
+      </LegalSection>
+
+      <LegalSection id="how-we-use-it" number={2} title="How we use it">
         <p>
-          When you submit our contact form, we collect the information you provide: your name,
-          email address, project type, budget range, and message. We use this only to respond to
-          your inquiry and discuss your project — we don&apos;t use it for anything else, and we
-          don&apos;t sell it.
-        </p>
-        <p>
-          We also use Vercel Analytics to understand overall site traffic (e.g. page views). It is
-          configured to operate without tracking cookies or collecting personally identifiable
-          information about individual visitors.
+          We use what you send us to reply, to discuss and deliver work you ask us for, and to keep
+          ordinary business records. We use traffic statistics only to understand how the Site is used.
+          We don&apos;t sell personal information, share it for advertising, or add you to a mailing list.
         </p>
       </LegalSection>
 
-      <LegalSection id="how-we-use-it" number={2} title="How we use your information">
+      <LegalSection id="service-providers" number={3} title="Service providers">
         <p>
-          Contact form submissions are used solely to respond to your inquiry, discuss a potential
-          project, and — if we move forward together — deliver that work. We do not use your
-          information for marketing you didn&apos;t ask for, and we do not share it with third
-          parties except as described below.
+          The Site is hosted by Vercel, and our email is provided by Google. These providers
+          process data on our behalf so the Site and our inbox work, under their own privacy and security
+          terms. We may also disclose information if the law requires it.
         </p>
       </LegalSection>
 
-      <LegalSection id="third-party-services" number={3} title="Third-party services">
+      <LegalSection id="accessibility-checks" number={4} title="Accessibility checks">
         <p>
-          Contact form submissions are delivered to us using EmailJS, a third-party email service.
-          Your submission passes through EmailJS&apos;s systems in order to reach our inbox. You can
-          review EmailJS&apos;s own privacy practices on their website.
-        </p>
-        <p>
-          If we build you a preview/demo site, it is hosted on our own infrastructure at a
-          baynestudio.com subdomain path during the sales process, and is not indexed by search
-          engines.
+          When we review a website&apos;s accessibility, we look only at pages and documents that are
+          publicly available, the same as any visitor. We don&apos;t sign in, submit forms, or collect
+          information about that site&apos;s visitors. Reports we prepare are shared only with the
+          organization they&apos;re about, unless it tells us otherwise.
         </p>
       </LegalSection>
 
-      <LegalSection id="data-retention" number={4} title="Data retention">
+      <LegalSection id="retention" number={5} title="How long we keep it">
         <p>
-          We retain contact form submissions for as long as reasonably necessary to respond to your
-          inquiry and, if we work together, for the duration of our business relationship plus a
-          reasonable period afterward for our records. You can request deletion at any time — see
-          Contact below.
+          We keep emails for as long as needed to respond and, if we work together, for the length of the
+          engagement plus a reasonable period for our records and tax obligations. Analytics are kept in
+          aggregate only.
         </p>
       </LegalSection>
 
-      <LegalSection id="your-choices" number={5} title="Your choices">
+      <LegalSection id="your-choices" number={6} title="Your choices">
         <p>
-          You can ask us to access, correct, or delete any personal information we hold about you by
-          emailing us at the address below. We&apos;ll respond promptly.
+          You can ask us to tell you what we hold about you, correct it, or delete it by emailing us. We
+          aim to respond within 30 days.
         </p>
       </LegalSection>
 
-      <LegalSection id="changes" number={6} title="Changes to this policy">
+      <LegalSection id="our-apps" number={7} title="Our apps">
         <p>
-          We may update this policy from time to time as our business or applicable law changes.
-          We&apos;ll update the date at the top of this page when we do.
+          This policy covers the Site only. Our app barzi has its own{" "}
+          <a href="/barzi/privacy">privacy policy</a>.
         </p>
       </LegalSection>
 
-      <LegalSection id="contact" number={7} title="Contact">
+      <LegalSection id="changes" number={8} title="Changes">
         <p>
-          Questions about this policy or your data? Email us at{" "}
-          <a href="mailto:hello@baynestudio.com" className="text-foreground underline underline-offset-4 decoration-foreground/30 hover:decoration-foreground transition-colors">
-            hello@baynestudio.com
-          </a>
-          .
+          We may update this policy as our work or the law changes. When we do, we&apos;ll change the date
+          at the top of this page.
+        </p>
+      </LegalSection>
+
+      <LegalSection id="contact" number={9} title="Contact">
+        <p>
+          Questions about this policy or your information? Email{" "}
+          <a href="mailto:hello@baynestudio.com">hello@baynestudio.com</a>. Matthew Bayne LLC, Jersey
+          City, New Jersey.
         </p>
       </LegalSection>
     </LegalPage>
+  )
+}
+
+function LegalLists() {
+  return (
+    <>
+      <p>We only collect:</p>
+      <LegalList
+        items={[
+          <>
+            <strong className="font-semibold text-[#14213d]">What you send us.</strong> If you email us, we
+            receive your name, email address and whatever you include in your message.
+          </>,
+          <>
+            <strong className="font-semibold text-[#14213d]">Basic traffic statistics.</strong> We use Vercel
+            Web Analytics to count page views. It doesn&apos;t use cookies and doesn&apos;t identify
+            individual visitors.
+          </>,
+          <>
+            <strong className="font-semibold text-[#14213d]">Standard server logs.</strong> Our hosting
+            provider records technical data such as IP address and browser type to deliver and secure the
+            Site.
+          </>,
+        ]}
+      />
+      <p>The Site has no contact forms, accounts or advertising.</p>
+    </>
   )
 }

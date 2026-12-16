@@ -21,9 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Bayne Studio - The Studio That Ships',
-  description: 'Bayne Studio builds consumer-facing iOS apps and custom websites for clients who want software done right — fast, clean, and built to last.',
-  generator: 'v0.app',
+  title: 'Bayne Studio: web accessibility for public institutions',
+  description: 'Bayne Studio helps New Jersey towns, libraries and local institutions meet ADA Title II and WCAG 2.1 AA.',
 }
 
 export default function RootLayout({
