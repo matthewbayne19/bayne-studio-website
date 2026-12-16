@@ -60,14 +60,14 @@ export function LegalPage({
           {/* Table of contents - desktop only, sticky */}
           <nav className="hidden lg:block">
             <div className="sticky top-24">
-              <span className="text-xs font-mono text-muted-foreground/70 uppercase tracking-wider mb-4 block">
+              <span className="text-xs font-mono text-muted-foreground uppercase tracking-wider mb-4 block">
                 On this page
               </span>
               <ul className="space-y-3 border-l border-foreground/10">
                 {sections.map((section, i) => (
                   <li key={section.id}>
                     <a href={`#${section.id}`} className="group flex items-start gap-3 pl-4 -ml-px border-l border-transparent hover:border-foreground/40 transition-colors py-0.5">
-                      <span className="font-mono text-xs text-muted-foreground/60 pt-0.5">
+                      <span className="font-mono text-xs text-muted-foreground pt-0.5">
                         {String(i + 1).padStart(2, "0")}
                       </span>
                       <span className="text-sm text-muted-foreground group-hover:text-foreground transition-colors">
