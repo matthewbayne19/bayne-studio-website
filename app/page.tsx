@@ -1,11 +1,12 @@
 import type { Metadata } from "next"
-import { NightShiftHome } from "@/components/night/home"
+import { CivicHome } from "@/components/civic/home"
 
 export const metadata: Metadata = {
-  title: "Bayne Studio: independent app and software studio",
-  description: "Bayne Studio is an independent software studio in Jersey City. We make our own apps, like barzi, and build custom software, portals and websites for the places people go.",
+  title: "Bayne Studio: web accessibility for public institutions",
+  description:
+    "Bayne Studio helps New Jersey towns, libraries and local institutions meet ADA Title II and WCAG 2.1 AA: accessibility audits, remediation, accessible rebuilds and ongoing care.",
 }
 
 export default function Home() {
-  return <NightShiftHome />
+  return <CivicHome />
 }
