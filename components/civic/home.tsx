@@ -64,10 +64,7 @@ export function CivicHome() {
       </a>
 
       <div className="bg-[#0b2545] px-5 py-2.5 text-center text-[13px] leading-snug text-[#e8edf5] sm:px-6">
-        New federal rule: public websites must meet WCAG 2.1 AA by April 2027 or April 2028.{" "}
-        <a href="#deadlines" className={`font-semibold text-[#ffd28a] underline underline-offset-2 ${focus}`}>
-          See which applies to you
-        </a>
+        New federal rule: public websites must meet WCAG 2.1 AA by April 2027 or April 2028.
       </div>
 
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
@@ -207,15 +204,24 @@ export function CivicHome() {
           </section>
 
           <section id="work" aria-labelledby="work-title" className="flex scroll-mt-6 flex-col gap-8 border-t border-[#d8d2c4] py-16 sm:py-[88px] lg:flex-row lg:items-center lg:gap-14">
-            <div className="relative h-[240px] w-full overflow-hidden rounded-xl sm:h-[340px] lg:h-[380px] lg:flex-[1_1_460px]">
+            <figure className="m-0 w-full overflow-hidden rounded-xl border border-[#d8d2c4] bg-white shadow-[0_24px_48px_-28px_rgba(11,37,69,0.45)] lg:flex-[1_1_520px]">
+              <div aria-hidden="true" className="flex items-center gap-3 border-b border-[#ebe6da] bg-[#f1ece2] px-4 py-2.5">
+                <span className="flex gap-1.5">
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#d8d2c4]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#d8d2c4]" />
+                  <span className="h-2.5 w-2.5 rounded-full bg-[#d8d2c4]" />
+                </span>
+                <span className="flex-1 truncate rounded bg-white px-3 py-1 text-center text-[12px] text-[#5a6478]">mulliganshoboken.com</span>
+              </div>
               <Image
-                src="/work/mulligans-porch.jpg"
-                alt="Mulligan's Pub on First Street in Hoboken"
-                fill
-                sizes="(min-width: 1024px) 560px, 100vw"
-                className="object-cover"
+                src="/work/mulligans-home.webp"
+                alt="The new mulliganshoboken.com homepage: the pub's mural-covered building on First Street under the headline Welcome to Mulligan's"
+                width={1600}
+                height={1000}
+                sizes="(min-width: 1024px) 580px, 100vw"
+                className="block h-auto w-full"
               />
-            </div>
+            </figure>
             <div className="flex min-w-0 flex-col gap-4 sm:gap-[18px] lg:flex-[1_1_440px]">
               <p className="m-0 text-[12px] font-semibold uppercase tracking-[0.14em] text-[#8a3b12] sm:text-[13px]">Recent rebuild · Hoboken</p>
               <h2 id="work-title" className="m-0 font-[family-name:var(--font-civic-serif)] text-[30px] font-normal leading-[1.1] tracking-[-0.02em] sm:text-[40px] lg:text-[46px]">
