@@ -69,29 +69,15 @@ export function CivicHome() {
 
       <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
         <header className="flex flex-col gap-4 border-b border-[#d8d2c4] py-5 sm:py-6 md:flex-row md:items-center md:justify-between">
-          <div className="flex items-center justify-between gap-4">
-            <a href="/" className={`rounded font-[family-name:var(--font-civic-serif)] text-[24px] font-medium tracking-[-0.01em] text-[#14213d] no-underline sm:text-[26px] ${focus}`}>
-              Bayne Studio
-            </a>
-            <a
-              href="#contact"
-              className={`rounded-md bg-[#0b2545] px-4 py-3 text-[14px] font-semibold text-white no-underline hover:bg-[#13335c] md:hidden ${focus}`}
-            >
-              Free check
-            </a>
-          </div>
+          <a href="/" className={`self-start rounded font-[family-name:var(--font-civic-serif)] text-[24px] font-medium tracking-[-0.01em] text-[#14213d] no-underline sm:text-[26px] ${focus}`}>
+            Bayne Studio
+          </a>
           <nav aria-label="Main" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-[15px] font-medium">
             {navLinks.map((l) => (
               <a key={l.href} href={l.href} className={`rounded py-1 text-[#0b2545] no-underline hover:text-[#8a3b12] hover:underline ${focus}`}>
                 {l.label}
               </a>
             ))}
-            <a
-              href="#contact"
-              className={`hidden rounded-md bg-[#0b2545] px-[18px] py-3 font-semibold text-white no-underline hover:bg-[#13335c] md:inline-block ${focus}`}
-            >
-              Request a free check
-            </a>
           </nav>
         </header>
       </div>
