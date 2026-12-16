@@ -84,7 +84,7 @@ export function CivicHome() {
 
       <main id="main">
         <div className="mx-auto max-w-[1200px] px-5 sm:px-8">
-          <section className="flex flex-col gap-10 py-14 sm:py-20 lg:flex-row lg:items-end lg:gap-14 lg:py-[88px]">
+          <section className="flex flex-col gap-10 py-14 sm:py-20 lg:flex-row lg:items-center lg:gap-14 lg:py-[88px]">
             <div className="min-w-0 lg:flex-[1_1_600px]">
               <p className="mb-5 text-[12px] font-semibold uppercase tracking-[0.14em] text-[#8a3b12] sm:mb-6 sm:text-[13px]">
                 Web accessibility for public institutions
@@ -95,20 +95,6 @@ export function CivicHome() {
               <p className="mt-6 max-w-[600px] text-[18px] leading-relaxed text-[#3a4560] sm:mt-8 sm:text-[20px]">
                 Bayne Studio helps towns, libraries and local institutions meet ADA Title II and WCAG 2.1 AA. We find the barriers on your site, fix them, and rebuild when it&apos;s time.
               </p>
-              <div className="mt-8 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:gap-3.5">
-                <a
-                  href="#contact"
-                  className={`rounded-md bg-[#0b2545] px-6 py-4 text-center font-semibold text-white no-underline hover:bg-[#13335c] ${focus}`}
-                >
-                  Get a free accessibility check
-                </a>
-                <a
-                  href="#deadlines"
-                  className={`rounded-md border-[1.5px] border-[#0b2545] px-[22px] py-[15px] text-center font-semibold text-[#0b2545] no-underline hover:bg-white ${focus}`}
-                >
-                  Know your deadline
-                </a>
-              </div>
             </div>
 
             <aside
