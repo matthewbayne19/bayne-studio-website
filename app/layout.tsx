@@ -21,8 +21,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Bayne Studio: web accessibility for public institutions',
-  description: 'Bayne Studio helps New Jersey towns, libraries and local institutions meet ADA Title II and WCAG 2.1 AA.',
+  title: 'Bayne Studio: apps for real life',
+  description: 'Bayne Studio is an independent app studio in Jersey City. We make barzi and Pupdate, and build iPhone apps, web apps, websites and custom tools.',
 }
 
 export default function RootLayout({

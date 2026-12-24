@@ -16,17 +16,16 @@ const sections = [
 
 export default function AccessibilityStatementPage() {
   return (
-    <LegalPage eyebrow="Accessibility" title="Accessibility Statement" lastUpdated="December 2026" sections={sections}>
+    <LegalPage eyebrow="Accessibility" title="Accessibility Statement" lastUpdated="December 2026" color="#7fd39a" sections={sections}>
       <LegalIntro>
-        Accessibility is the core of our work for public institutions, so we hold baynestudio.com to the
-        same standard we hold our clients&apos; sites to. Everyone should be able to use it, including
-        people who use screen readers, keyboards, magnification or voice control.
+        Everyone should be able to use baynestudio.com, including people who use screen readers,
+        keyboards, magnification or voice control.
       </LegalIntro>
 
       <LegalSection id="standard" number={1} title="Our standard">
         <p>
           This site is designed and built to conform to the Web Content Accessibility Guidelines (WCAG)
-          2.1, Level AA, the standard named in the Department of Justice&apos;s ADA Title II web rule.
+          2.1, Level AA.
         </p>
       </LegalSection>
 

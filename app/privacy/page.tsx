@@ -20,7 +20,7 @@ const sections = [
 
 export default function PrivacyPolicyPage() {
   return (
-    <LegalPage eyebrow="Legal" title="Privacy Policy" lastUpdated="December 2026" sections={sections}>
+    <LegalPage eyebrow="Legal" title="Privacy Policy" lastUpdated="December 2026" color="#54c8f5" sections={sections}>
       <LegalIntro>
         This policy explains how Matthew Bayne LLC, doing business as Bayne Studio (&quot;we,&quot;
         &quot;us&quot;), handles information connected to baynestudio.com (the &quot;Site&quot;). The short
@@ -73,8 +73,9 @@ export default function PrivacyPolicyPage() {
 
       <LegalSection id="our-apps" number={7} title="Our apps">
         <p>
-          This policy covers the Site only. Our app barzi has its own{" "}
-          <a href="/barzi/privacy">privacy policy</a>.
+          This policy covers the Site only. Our apps have their own privacy policies:{" "}
+          <a href="/barzi/privacy">barzi</a> and{" "}
+          <a href="https://www.getpupdate.com/privacy">Pupdate</a>.
         </p>
       </LegalSection>
 
@@ -103,16 +104,16 @@ function LegalLists() {
       <LegalList
         items={[
           <>
-            <strong className="font-semibold text-[#14213d]">What you send us.</strong> If you email us, we
+            <strong className="font-semibold text-[#141018]">What you send us.</strong> If you email us, we
             receive your name, email address and whatever you include in your message.
           </>,
           <>
-            <strong className="font-semibold text-[#14213d]">Basic traffic statistics.</strong> We use Vercel
+            <strong className="font-semibold text-[#141018]">Basic traffic statistics.</strong> We use Vercel
             Web Analytics to count page views. It doesn&apos;t use cookies and doesn&apos;t identify
             individual visitors.
           </>,
           <>
-            <strong className="font-semibold text-[#14213d]">Standard server logs.</strong> Our hosting
+            <strong className="font-semibold text-[#141018]">Standard server logs.</strong> Our hosting
             provider records technical data such as IP address and browser type to deliver and secure the
             Site.
           </>,
