@@ -1,12 +1,18 @@
-import type { Metadata } from "next"
-import { CivicHome } from "@/components/civic/home"
+import type { Metadata, Viewport } from "next"
+import { Stories } from "@/components/stories/stories"
+
+const title = "Bayne Studio: apps for real life"
+const description =
+  "Bayne Studio is an independent app studio in Jersey City. We make barzi and Pupdate, and build iPhone apps, web apps, websites and custom tools."
 
 export const metadata: Metadata = {
-  title: "Bayne Studio: web accessibility for public institutions",
-  description:
-    "Bayne Studio helps New Jersey towns, libraries and local institutions meet ADA Title II and WCAG 2.1 AA: accessibility audits, remediation, accessible rebuilds and ongoing care.",
+  title,
+  description,
+  openGraph: { title, description, url: "https://www.baynestudio.com", siteName: "Bayne Studio", type: "website" },
 }
 
+export const viewport: Viewport = { themeColor: "#ff7bac" }
+
 export default function Home() {
-  return <CivicHome />
+  return <Stories />
 }

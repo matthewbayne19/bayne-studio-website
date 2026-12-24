@@ -21,7 +21,7 @@ const sections = [
 
 export default function TermsPage() {
   return (
-    <LegalPage eyebrow="Legal" title="Terms of Use" lastUpdated="December 2026" sections={sections}>
+    <LegalPage eyebrow="Legal" title="Terms of Use" lastUpdated="December 2026" color="#ffc52e" sections={sections}>
       <LegalIntro>
         These terms cover your use of baynestudio.com (the &quot;Site&quot;), run by Matthew Bayne LLC,
         doing business as Bayne Studio (&quot;we,&quot; &quot;us&quot;). By using the Site, you agree to them.

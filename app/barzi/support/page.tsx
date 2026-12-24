@@ -22,6 +22,7 @@ export default function BarziSupportPage() {
       eyebrow="barzi"
       title="barzi support"
       lastUpdated="October 29, 2026"
+      color="#8c7bff"
       sections={sections}
     >
       <p className="text-base text-foreground/80 leading-relaxed mb-14 max-w-[560px]">
